@@ -110,5 +110,4 @@ Pull requests are welcome! Please:
 ## License
 MIT License. See LICENSE file.
 
-## Authors
-PulsewaveSoftware, 2025
+
